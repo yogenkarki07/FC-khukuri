@@ -1,0 +1,318 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Grounds Info | FC Khukuri Auckland</title>
+  <meta name="description" content="Contact Football Club Khukuri Auckland. Match venue directions for Keith Hay Park and Ngahue Reserve, coaching directory, and executive contacts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <!-- Desktop Titlebar -->
+  <div class="desktop-titlebar">
+    <div class="titlebar-brand">
+      <img src="assets/khukuri.svg" alt="FCK Crest">
+      <span>FC Khukuri Auckland — Official Desktop App (v2.4)</span>
+    </div>
+    <div class="titlebar-status">
+      <span class="status-pill"><span class="status-dot"></span> Secretariat Online</span>
+      <span id="liveAucklandClock">--:--:-- NZST (Auckland)</span>
+    </div>
+    <div class="titlebar-controls">
+      <button class="titlebar-btn" id="winMinimizeBtn">─</button>
+      <button class="titlebar-btn" id="winMaximizeBtn">▢</button>
+      <button class="titlebar-btn close-btn" id="winCloseBtn">✕</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <a href="index.html" class="club-brand">
+        <img src="assets/khukuri.svg" alt="FC Khukuri Logo" class="club-crest">
+        <div class="brand-text">
+          <h1>FC <span>KHUKURI</span></h1>
+          <p>Auckland • New Zealand</p>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="matches.html" class="nav-link badge-link">Matches & Tournaments</a></li>
+        <li><a href="trials.html" class="nav-link">Trials 2026</a></li>
+        <li><a href="events.html" class="nav-link">Events</a></li>
+        <li><a href="training.html" class="nav-link">Training</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        <li><a href="signin.html" class="nav-link">Portal</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <div id="navAuthContainer">
+          <a href="signin.html" class="btn btn-primary btn-sm">Member Portal</a>
+        </div>
+        <button class="mobile-toggle" id="mobileNavToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- NRF Ticker -->
+  <div class="nrf-live-ticker">
+    <div class="ticker-left">
+      <span class="ticker-tag">CLUB SECRETARIAT</span>
+      <div class="ticker-content">
+        <span>Headquarters &amp; Executive Committee Office • Keith Hay Park Pavilion, Auckland</span>
+      </div>
+    </div>
+    <div class="ticker-right">
+      <div id="nrfLiveWeather">Loading Auckland Pitch Weather...</div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="page-wrapper">
+
+      <!-- Page Hero -->
+      <section class="page-hero">
+        <div class="page-hero-badge">📬 Connect With Us</div>
+        <h1>Contact Football Club Khukuri Auckland</h1>
+        <p>
+          Whether you want to inquire about playing, partnering as a club sponsor, arranging a friendly match, or finding directions to Keith Hay Park, our management team is here to assist.
+        </p>
+      </section>
+
+      <!-- 2-Column Contact Layout -->
+      <div class="contact-layout-2col">
+        
+        <!-- Left: Inquiry Form -->
+        <div class="card">
+          <div class="section-header" style="margin-bottom: 20px;">
+            <div class="section-title">
+              <h2>Send an Official Message</h2>
+              <p>Direct message to the club secretary and coaching directors</p>
+            </div>
+          </div>
+
+          <form id="clubContactForm">
+            <div class="form-group">
+              <label class="form-label">Your Full Name <span class="req">*</span></label>
+              <input type="text" id="contactName" class="form-control" placeholder="e.g. Anup Gurung" required>
+            </div>
+
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+              <div class="form-group">
+                <label class="form-label">Email Address <span class="req">*</span></label>
+                <input type="email" id="contactEmail" class="form-control" placeholder="e.g. anup@example.co.nz" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Phone Number (Optional)</label>
+                <input type="tel" id="contactPhone" class="form-control" placeholder="e.g. 021 555 1234">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Inquiry Department / Subject <span class="req">*</span></label>
+              <select id="contactSubject" class="form-control" required>
+                <option value="" disabled selected>Choose Topic...</option>
+                <option value="General Inquiry">General Club Inquiry</option>
+                <option value="Trials & Academy">Player Trials &amp; Academy Admissions</option>
+                <option value="Sponsorship & Partnership">Corporate Sponsorship &amp; Community Partner</option>
+                <option value="Friendly Match Request">Friendly Match / Tournament Invitation</option>
+                <option value="Media & Community Relations">Media, Press &amp; Cultural Events</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Message Details <span class="req">*</span></label>
+              <textarea id="contactMessage" class="form-control" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <div style="text-align: right;">
+              <button type="submit" class="btn btn-primary btn-md">Send Official Message ➔</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right: Contact Channels & Grounds -->
+        <div>
+          <div class="contact-methods-grid">
+            <div class="contact-method-card">
+              <span class="method-icon">📧</span>
+              <h4>Official Email</h4>
+              <p>admin@fckhukuri.co.nz<br>info@fckhukuri.co.nz</p>
+            </div>
+
+            <div class="contact-method-card">
+              <span class="method-icon">📞</span>
+              <h4>Club Hotline</h4>
+              <p>+64 9 828 7700<br>Mob: +64 21 098 7654</p>
+            </div>
+
+            <div class="contact-method-card">
+              <span class="method-icon">🏟️</span>
+              <h4>Matchday Ground</h4>
+              <p>Keith Hay Park Turf 1<br>660 Richardson Rd, Mt Roskill</p>
+            </div>
+
+            <div class="contact-method-card">
+              <span class="method-icon">🇳🇵</span>
+              <h4>Affiliation</h4>
+              <p>Northern Region Football (NRF)<br>NANZ Community Football</p>
+            </div>
+          </div>
+
+          <div class="card" style="background:linear-gradient(135deg, rgba(10,25,47,0.95) 0%, rgba(200,16,46,0.15) 100%);">
+            <h3 style="font-size:1.1rem; font-weight:800; color:#FFF; margin-bottom:10px;">Community WhatsApp Channel</h3>
+            <p style="font-size:0.86rem; color:var(--text-secondary); line-height:1.5; margin-bottom:16px;">
+              Join our 850+ member WhatsApp supporters group for live match score alerts, carpool coordination to away matches, and community social announcements.
+            </p>
+            <button class="btn btn-blue btn-sm" onclick="showToast('WhatsApp invite link copied to clipboard!','success')">🔗 Copy WhatsApp Group Link</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Committee & Leadership Directory -->
+      <section style="margin-bottom: 40px;">
+        <div class="section-header">
+          <div class="section-title">
+            <h2>Executive Committee &amp; Coaching Staff</h2>
+            <p>Leadership dedicated to developing Nepalese football in New Zealand</p>
+          </div>
+        </div>
+
+        <div class="committee-grid">
+          <div class="staff-card">
+            <div class="staff-avatar">PG</div>
+            <div class="staff-info">
+              <h4>Prem Gurung</h4>
+              <div class="role">Club President</div>
+              <a href="mailto:president@fckhukuri.co.nz" class="email-link">president@fckhukuri.co.nz</a>
+            </div>
+          </div>
+
+          <div class="staff-card">
+            <div class="staff-avatar">RG</div>
+            <div class="staff-info">
+              <h4>Coach Roshan Gurung</h4>
+              <div class="role">Head Coach (Senior Men)</div>
+              <a href="mailto:roshan.g@fckhukuri.co.nz" class="email-link">roshan.g@fckhukuri.co.nz</a>
+            </div>
+          </div>
+
+          <div class="staff-card">
+            <div class="staff-avatar">ST</div>
+            <div class="staff-info">
+              <h4>Coach Sabina Thapa</h4>
+              <div class="role">Head Coach (Senior Women)</div>
+              <a href="mailto:sabina.t@fckhukuri.co.nz" class="email-link">sabina.t@fckhukuri.co.nz</a>
+            </div>
+          </div>
+
+          <div class="staff-card">
+            <div class="staff-avatar">BS</div>
+            <div class="staff-info">
+              <h4>Bikash Shrestha</h4>
+              <div class="role">Youth Academy Director</div>
+              <a href="mailto:academy@fckhukuri.co.nz" class="email-link">academy@fckhukuri.co.nz</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Auckland Ground Directions & Transport Guide -->
+      <div class="transport-box">
+        <div class="section-header" style="margin-bottom: 0;">
+          <div class="section-title">
+            <h2>🚗 Auckland Transport &amp; Venue Directions</h2>
+            <p>How to reach our home grounds and training complexes in Auckland</p>
+          </div>
+        </div>
+
+        <div class="transport-grid">
+          <div class="transport-item">
+            <h4>Keith Hay Park (Home Matches &amp; Men's Training)</h4>
+            <p>
+              📍 <strong>Address:</strong> 660 Richardson Road, Mount Roskill, Auckland 1041<br>
+              🚌 <strong>Bus Routes:</strong> 24B, 24R, or 25B from Auckland CBD (Stop: Richardson Rd / Keith Hay Park).<br>
+              🚗 <strong>Parking:</strong> 250+ free parking bays available via the Arundel Street or Richardson Road park entrances.
+            </p>
+          </div>
+
+          <div class="transport-item">
+            <h4>Ngahue Reserve (Women's &amp; Academy Complex)</h4>
+            <p>
+              📍 <strong>Address:</strong> 62-80 College Road, St Johns, Auckland 1072<br>
+              🚆 <strong>Train &amp; Bus:</strong> Eastern Line train to Glen Innes Station, then a 10-minute walk or 782 bus.<br>
+              🚗 <strong>Parking:</strong> On-site parking at Auckland Netball Centre / Ngahue Reserve Turf.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="crest-row">
+          <img src="assets/khukuri.svg" alt="FCK Crest">
+          <div>
+            <h3 style="font-size:1.15rem; font-weight:900; color:#FFF;">FOOTBALL CLUB KHUKURI</h3>
+            <span style="font-size:0.75rem; color:var(--accent-blue); font-weight:700;">AUCKLAND • NEW ZEALAND</span>
+          </div>
+        </div>
+        <p>
+          Connecting Nepalese footballers and supporters throughout Greater Auckland.
+        </p>
+        <div class="footer-motto">वीरता र एकता • Courage, Unity &amp; Passion</div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Squads</h4>
+        <ul class="footer-links">
+          <li><a href="training.html">Senior Men</a></li>
+          <li><a href="training.html">Senior Women</a></li>
+          <li><a href="training.html">Reserves Squad</a></li>
+          <li><a href="training.html">Youth U13–U19</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="matches.html">Matches &amp; Tournaments</a></li>
+          <li><a href="trials.html">Trials 2026</a></li>
+          <li><a href="events.html">Events &amp; Galas</a></li>
+          <li><a href="signin.html">Member Portal</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Postal Address</h4>
+        <p style="color:var(--text-secondary); font-size:0.86rem;">
+          FC Khukuri Auckland Inc.<br>
+          PO Box 16349, Sandringham<br>
+          Auckland 1351, New Zealand
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Football Club Khukuri Auckland. All Rights Reserved.</div>
+      <div>Affiliated with Northern Region Football (NRF).</div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

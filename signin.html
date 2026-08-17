@@ -1,0 +1,261 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign-in &amp; Member Portal | FC Khukuri Auckland</title>
+  <meta name="description" content="Access your FC Khukuri Auckland player dashboard, coaching records, training check-ins, and membership pass.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/signin.css">
+</head>
+<body>
+
+  <!-- Desktop Titlebar -->
+  <div class="desktop-titlebar">
+    <div class="titlebar-brand">
+      <img src="assets/khukuri.svg" alt="FCK Crest">
+      <span>FC Khukuri Auckland — Official Desktop App (v2.4)</span>
+    </div>
+    <div class="titlebar-status">
+      <span class="status-pill"><span class="status-dot"></span> Member Portal Online</span>
+      <span id="liveAucklandClock">--:--:-- NZST (Auckland)</span>
+    </div>
+    <div class="titlebar-controls">
+      <button class="titlebar-btn" id="winMinimizeBtn">─</button>
+      <button class="titlebar-btn" id="winMaximizeBtn">▢</button>
+      <button class="titlebar-btn close-btn" id="winCloseBtn">✕</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <a href="index.html" class="club-brand">
+        <img src="assets/khukuri.svg" alt="FC Khukuri Logo" class="club-crest">
+        <div class="brand-text">
+          <h1>FC <span>KHUKURI</span></h1>
+          <p>Auckland • New Zealand</p>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="matches.html" class="nav-link badge-link">Matches & Tournaments</a></li>
+        <li><a href="trials.html" class="nav-link">Trials 2026</a></li>
+        <li><a href="events.html" class="nav-link">Events</a></li>
+        <li><a href="training.html" class="nav-link">Training</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="signin.html" class="nav-link active">Portal</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <div id="navAuthContainer">
+          <a href="signin.html" class="btn btn-primary btn-sm">Member Portal</a>
+        </div>
+        <button class="mobile-toggle" id="mobileNavToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- NRF Ticker -->
+  <div class="nrf-live-ticker">
+    <div class="ticker-left">
+      <span class="ticker-tag">PORTAL DESK</span>
+      <div class="ticker-content">
+        <span>FC Khukuri Member &amp; Player Central • Access training passes and stats</span>
+      </div>
+    </div>
+    <div class="ticker-right">
+      <div id="nrfLiveWeather">Loading Auckland Pitch Weather...</div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="page-wrapper">
+
+      <!-- Page Hero -->
+      <section class="page-hero">
+        <div class="page-hero-badge">🔐 Player &amp; Coach Portal</div>
+        <h1>FC Khukuri Member Portal</h1>
+        <p>
+          Sign in to manage your competitive registrations, check training attendance, view squad stats, and access official club passes.
+        </p>
+      </section>
+
+      <!-- Dashboard View (Shown if Logged In) -->
+      <div id="dashboardSection" style="display:none;">
+        <!-- Injected via js/signin.js -->
+      </div>
+
+      <!-- Auth Form Container (Shown if Logged Out) -->
+      <div class="auth-wrapper" id="authFormSection">
+        <div class="auth-card">
+
+          <!-- Demo Quick Logins -->
+          <div class="demo-buttons-box">
+            <span>⚡ Quick Demo One-Click Access:</span>
+            <div class="demo-btn-group">
+              <button class="demo-pill" data-demo="player">👤 Player (Sujan)</button>
+              <button class="demo-pill" data-demo="coach">🛡️ Coach (Roshan)</button>
+              <button class="demo-pill" data-demo="parent">🌱 Parent (Sita)</button>
+            </div>
+          </div>
+
+          <!-- Auth Tabs -->
+          <div class="auth-tabs">
+            <button class="auth-tab-btn active" data-tab="signin">Sign In</button>
+            <button class="auth-tab-btn" data-tab="signup">Register Member</button>
+            <button class="auth-tab-btn" data-tab="forgot">Reset</button>
+          </div>
+
+          <!-- 1. Sign In Form -->
+          <div id="signinFormWrapper">
+            <form id="signinForm">
+              <div class="form-group">
+                <label class="form-label">Email Address or Member ID <span class="req">*</span></label>
+                <input type="email" id="loginEmail" class="form-control" placeholder="e.g. sujan.m@fckhukuri.co.nz" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Password <span class="req">*</span></label>
+                <input type="password" id="loginPassword" class="form-control" placeholder="••••••••" required>
+              </div>
+
+              <div style="margin-top: 24px;">
+                <button type="submit" class="btn btn-primary" style="width:100%;">Sign In to Portal ➔</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- 2. Sign Up Form -->
+          <div id="signupFormWrapper" style="display:none;">
+            <form id="signupForm">
+              <div class="form-group">
+                <label class="form-label">Full Name <span class="req">*</span></label>
+                <input type="text" id="regName" class="form-control" placeholder="e.g. Kiran Shrestha" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Email Address <span class="req">*</span></label>
+                <input type="email" id="regEmail" class="form-control" placeholder="e.g. kiran@example.co.nz" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Club Membership Role <span class="req">*</span></label>
+                <select id="regRole" class="form-control" required>
+                  <option value="Senior Player">Senior Competitive Player</option>
+                  <option value="Youth Academy Player">Youth Academy Player</option>
+                  <option value="Youth Parent / Guardian">Youth Parent / Guardian</option>
+                  <option value="Coach / Technical Staff">Coach / Technical Staff</option>
+                  <option value="Club Supporter / Fan">Club Supporter / Fan</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Target Squad / Category <span class="req">*</span></label>
+                <select id="regSquad" class="form-control" required>
+                  <option value="Senior Men First Team">Senior Men's First Team (NRF Conf)</option>
+                  <option value="Senior Men Reserves">Senior Men's Reserves</option>
+                  <option value="Senior Women First Team">Senior Women's First Team (NRF Alliance)</option>
+                  <option value="Senior Women Reserves">Senior Women's Reserves</option>
+                  <option value="Youth U13-U19 Academy">Youth Academy (U13–U19)</option>
+                  <option value="Community Supporter">Community Club Supporter</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Create Password <span class="req">*</span></label>
+                <input type="password" id="regPassword" class="form-control" placeholder="Create strong password" required>
+              </div>
+
+              <div style="margin-top: 24px;">
+                <button type="submit" class="btn btn-blue" style="width:100%;">Create Member Profile ➔</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- 3. Forgot Password Form -->
+          <div id="forgotFormWrapper" style="display:none;">
+            <form id="forgotForm">
+              <p style="font-size:0.86rem; color:var(--text-secondary); margin-bottom:16px;">
+                Enter your registered club email address and we'll dispatch a password reset code.
+              </p>
+
+              <div class="form-group">
+                <label class="form-label">Registered Email <span class="req">*</span></label>
+                <input type="email" id="forgotEmail" class="form-control" placeholder="e.g. sujan@example.co.nz" required>
+              </div>
+
+              <div style="margin-top: 24px;">
+                <button type="submit" class="btn btn-secondary" style="width:100%;">Send Reset Instructions</button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="crest-row">
+          <img src="assets/khukuri.svg" alt="FCK Crest">
+          <div>
+            <h3 style="font-size:1.15rem; font-weight:900; color:#FFF;">FOOTBALL CLUB KHUKURI</h3>
+            <span style="font-size:0.75rem; color:var(--accent-blue); font-weight:700;">AUCKLAND • NEW ZEALAND</span>
+          </div>
+        </div>
+        <p>
+          Empowering players, coaches, and families through unified club management and digital engagement.
+        </p>
+        <div class="footer-motto">वीरता र एकता • Courage, Unity &amp; Passion</div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Squads</h4>
+        <ul class="footer-links">
+          <li><a href="training.html">Senior Men</a></li>
+          <li><a href="training.html">Senior Women</a></li>
+          <li><a href="training.html">Reserves Squad</a></li>
+          <li><a href="training.html">Youth U13–U19</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="matches.html">Matches &amp; Tournaments</a></li>
+          <li><a href="trials.html">Trials 2026</a></li>
+          <li><a href="events.html">Events &amp; Galas</a></li>
+          <li><a href="training.html">Training Times</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Portal Support</h4>
+        <p style="color:var(--text-secondary); font-size:0.86rem;">
+          Need help with your player credentials or Comet registration? Email our Registrar at <strong>registrar@fckhukuri.co.nz</strong>.
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Football Club Khukuri Auckland. All Rights Reserved.</div>
+      <div>Affiliated with Northern Region Football (NRF).</div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/signin.js"></script>
+</body>
+</html>

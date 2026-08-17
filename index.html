@@ -1,0 +1,361 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Football Club Khukuri Auckland | Nepalese Football Club NZ</title>
+  <meta name="description" content="Official Desktop Application of Football Club Khukuri Auckland - The leading Nepalese football club competing in Northern Region Football (NRF) New Zealand.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <!-- Desktop App System Bar -->
+  <div class="desktop-titlebar">
+    <div class="titlebar-brand">
+      <img src="assets/khukuri.svg" alt="FCK Crest">
+      <span>FC Khukuri Auckland — Official Desktop App (v2.4)</span>
+    </div>
+    <div class="titlebar-status">
+      <span class="status-pill">
+        <span class="status-dot"></span>
+        NRF Live Sync Active
+      </span>
+      <span id="liveAucklandClock">--:--:-- NZST (Auckland)</span>
+    </div>
+    <div class="titlebar-controls">
+      <button class="titlebar-btn" id="winMinimizeBtn" title="Minimize App">─</button>
+      <button class="titlebar-btn" id="winMaximizeBtn" title="Maximize Window">▢</button>
+      <button class="titlebar-btn close-btn" id="winCloseBtn" title="Close App">✕</button>
+    </div>
+  </div>
+
+  <!-- App Header & Navigation -->
+  <header class="app-header">
+    <div class="header-container">
+      <a href="index.html" class="club-brand">
+        <img src="assets/khukuri.svg" alt="FC Khukuri Logo" class="club-crest">
+        <div class="brand-text">
+          <h1>FC <span>KHUKURI</span></h1>
+          <p>Auckland • New Zealand</p>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="matches.html" class="nav-link badge-link">Matches & Tournaments</a></li>
+        <li><a href="trials.html" class="nav-link">Trials 2026</a></li>
+        <li><a href="events.html" class="nav-link">Events</a></li>
+        <li><a href="training.html" class="nav-link">Training</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="signin.html" class="nav-link">Portal</a></li>
+      </ul>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <div id="navAuthContainer">
+          <a href="signin.html" class="btn btn-primary btn-sm">Member Portal</a>
+        </div>
+        <button class="mobile-toggle" id="mobileNavToggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- NRF Live Status & Weather Ticker -->
+  <div class="nrf-live-ticker">
+    <div class="ticker-left">
+      <span class="ticker-tag">NRF NZ FEED</span>
+      <div class="ticker-content">
+        <span>Northern Region Football Season 2026: <strong>FC Khukuri Men #1 (35 pts) & Women #1 (29 pts)</strong></span>
+        <span>• Next Match: <strong>Eastern Suburbs Red</strong> @ Keith Hay Park Turf 1</span>
+      </div>
+    </div>
+    <div class="ticker-right">
+      <div id="nrfLiveWeather">Loading Auckland Pitch Weather...</div>
+    </div>
+  </div>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    <div class="page-wrapper">
+
+      <!-- Hero Section with Live Matchday Countdown Card -->
+      <section class="home-hero">
+        <div class="hero-content">
+          <div class="hero-pill">🇳🇵 Proud Nepalese Heritage in Aotearoa 🇳🇿</div>
+          <h1>Pride, Passion &amp; <span class="blue">Brotherhood</span> on the Pitch</h1>
+          <p>
+            Welcome to the official desktop hub of Football Club Khukuri Auckland. Competing in Northern Region Football (NRF) competitions across Senior Men, Senior Women, Reserves, and Youth Academy tiers.
+          </p>
+          <div class="hero-actions">
+            <a href="trials.html" class="btn btn-primary btn-lg">⚡ Register for 2026 Trials</a>
+            <a href="matches.html" class="btn btn-secondary btn-lg">View NRF Fixtures</a>
+            <a href="training.html" class="btn btn-blue btn-lg">Training Schedules</a>
+          </div>
+        </div>
+
+        <!-- Next Matchday Preview Card -->
+        <div class="matchday-card">
+          <div class="matchday-badge">
+            <span class="matchday-tag">NEXT NRF FIXTURE</span>
+            <span style="font-size:0.75rem; color:var(--text-secondary); font-weight:600;">Round 15 • Premier Conf</span>
+          </div>
+
+          <div class="matchday-teams">
+            <div class="team-box">
+              <img src="assets/khukuri.svg" alt="FC Khukuri">
+              <span>FC Khukuri</span>
+            </div>
+            <div class="vs-badge">VS</div>
+            <div class="team-box">
+              <img src="assets/suburbs.svg" alt="Eastern Suburbs">
+              <span>Eastern Suburbs</span>
+            </div>
+          </div>
+
+          <div class="countdown-grid">
+            <div class="count-unit">
+              <span class="num" id="countDays">05</span>
+              <span class="label">Days</span>
+            </div>
+            <div class="count-unit">
+              <span class="num" id="countHours">03</span>
+              <span class="label">Hours</span>
+            </div>
+            <div class="count-unit">
+              <span class="num" id="countMins">18</span>
+              <span class="label">Mins</span>
+            </div>
+            <div class="count-unit">
+              <span class="num" id="countSecs">44</span>
+              <span class="label">Secs</span>
+            </div>
+          </div>
+
+          <div class="matchday-meta">
+            <div>📍 <strong>Keith Hay Park Turf 1</strong>, Mt Roskill, Auckland</div>
+            <div>⏰ <strong>Saturday, 22 Aug 2026 • 2:30 PM NZST</strong></div>
+            <div style="color:var(--status-green); font-weight:700;">✓ Pitch Approved by NRF Ground Inspection</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Key Club Statistics Ribbon -->
+      <section class="stats-ribbon">
+        <div class="stat-box">
+          <div class="stat-number">6<span class="plus">+</span></div>
+          <div class="stat-label">Active Competitive Squads</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number">#1</div>
+          <div class="stat-label">NRF Men's Conf Standing</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number">1,250<span class="plus">+</span></div>
+          <div class="stat-label">Nepalese Community Members</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number">2018</div>
+          <div class="stat-label">Year Founded in Auckland</div>
+        </div>
+      </section>
+
+      <!-- 2-Column Section: NRF Live Standings & Matchday Highlight -->
+      <div class="home-grid-2col">
+        
+        <!-- Column 1: Live NRF Auckland Standings Mini-Table -->
+        <div class="card">
+          <div class="section-header" style="margin-bottom: 12px;">
+            <div class="section-title">
+              <h2>🏆 Live NRF Standings</h2>
+              <p id="currentLeagueTitle">Northern Region Football Championship</p>
+            </div>
+            <button class="btn btn-secondary btn-sm" id="refreshNrfBtn">⚡ Re-sync NRF Data</button>
+          </div>
+
+          <!-- League Division Selector Tabs -->
+          <div class="league-tabs">
+            <button class="tab-btn league-tab-btn active" data-comp="senior_mens_conf">Men's Senior</button>
+            <button class="tab-btn league-tab-btn" data-comp="senior_womens_alliance">Women's Senior</button>
+            <button class="tab-btn league-tab-btn" data-comp="youth_u17_league">U17 Youth Academy</button>
+          </div>
+
+          <!-- Standings Table -->
+          <div class="table-responsive">
+            <table class="table-modern">
+              <thead>
+                <tr>
+                  <th>Pos</th>
+                  <th>Club</th>
+                  <th style="text-align:center;">P</th>
+                  <th style="text-align:center;">W</th>
+                  <th style="text-align:center;">GD</th>
+                  <th style="text-align:center;">Pts</th>
+                  <th style="text-align:center;">Form</th>
+                </tr>
+              </thead>
+              <tbody id="homeStandingsBody">
+                <!-- Injected via home.js -->
+              </tbody>
+            </table>
+          </div>
+
+          <div style="margin-top: 16px; text-align: right;">
+            <a href="matches.html" class="btn btn-secondary btn-sm">Full League Tables &amp; Brackets →</a>
+          </div>
+        </div>
+
+        <!-- Column 2: Recent Match Highlight & Squad Spotlight -->
+        <div class="card">
+          <div class="section-header" style="margin-bottom: 16px;">
+            <div class="section-title">
+              <h2>⭐ Last Match Victory</h2>
+              <p>NRF Men's Championship • Round 14</p>
+            </div>
+            <span style="font-size:0.75rem; color:var(--status-green); font-weight:700;">RESULT: WON 3-1</span>
+          </div>
+
+          <div style="background: rgba(0,0,0,0.3); border-radius: var(--radius-md); padding: 18px; border: 1px solid var(--border-subtle); margin-bottom: 18px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+              <div>
+                <span style="font-size:0.78rem; color:var(--text-secondary);">Takapuna FC Reserves</span>
+                <h3 style="font-size:1.4rem; color:var(--text-primary);">1</h3>
+              </div>
+              <div style="font-size:1.2rem; font-weight:900; color:var(--accent-blue);">FT</div>
+              <div style="text-align:right;">
+                <span style="font-size:0.78rem; color:var(--accent-blue); font-weight:700;">FC Khukuri Auckland</span>
+                <h3 style="font-size:1.4rem; color:var(--primary-crimson);">3</h3>
+              </div>
+            </div>
+            <p style="font-size:0.82rem; color:var(--text-secondary); border-top:1px solid var(--border-subtle); padding-top:8px;">
+              ⚽ <strong>FCK Scorers:</strong> B. Gurung (24', 68'), A. Thapa (81')<br>
+              ⚽ <strong>TAK Scorer:</strong> J. Smith (45')
+            </p>
+          </div>
+
+          <h3 style="font-size:1.05rem; font-weight:800; margin-bottom:10px; color:#FFF;">From the Head Coach</h3>
+          <p style="font-size:0.88rem; color:var(--text-secondary); line-height:1.6; margin-bottom:16px;">
+            "A dominating tactical display in Takapuna. Our transition game was sharp, and our defensive compactness kept their front three quiet. Now all eyes turn to Eastern Suburbs this Saturday at Keith Hay Park!"
+          </p>
+          <div style="display:flex; gap:10px;">
+            <a href="matches.html" class="btn btn-secondary btn-sm" style="flex:1;">Match Report</a>
+            <a href="training.html" class="btn btn-primary btn-sm" style="flex:1;">Training Plan</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Pillars Feature Grid -->
+      <section style="margin-bottom: 40px;">
+        <div class="section-header">
+          <div class="section-title">
+            <h2>The Khukuri Pathway &amp; Programs</h2>
+            <p>Cultivating athletic excellence and community unity in Auckland</p>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">⚔️</div>
+            <h3>Senior Men &amp; Women</h3>
+            <p>High-performance squads competing at top NRF conference levels and major national Nepalese tournaments like Gurkha Cup and Dashain Trophy.</p>
+            <a href="training.html" style="color:var(--accent-blue); font-weight:700; font-size:0.85rem; text-decoration:none; display:inline-block; margin-top:12px;">Senior Squad Details →</a>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">🌱</div>
+            <h3>Youth Academy (U13–U19)</h3>
+            <p>Structured football development curriculum led by licensed coaches focusing on technical mastery, game intelligence, and character building.</p>
+            <a href="training.html" style="color:var(--accent-blue); font-weight:700; font-size:0.85rem; text-decoration:none; display:inline-block; margin-top:12px;">Youth Academy Schedule →</a>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">🇳🇵</div>
+            <h3>Community &amp; Culture</h3>
+            <p>Uniting the Nepalese diaspora across Auckland through family football galas, cultural celebrations, youth clinics, and charitable initiatives.</p>
+            <a href="events.html" style="color:var(--accent-blue); font-weight:700; font-size:0.85rem; text-decoration:none; display:inline-block; margin-top:12px;">Explore Events &amp; Galas →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Affiliations & Partners Section -->
+      <section class="partners-section">
+        <h3>Affiliated Competitions &amp; Community Partners</h3>
+        <div class="partners-logos">
+          <div class="partner-item">⚽ Northern Region Football (NRF NZ)</div>
+          <div class="partner-item">🇳🇿 New Zealand Football</div>
+          <div class="partner-item">🇳🇵 Nepalese Association of NZ (NANZ)</div>
+          <div class="partner-item">📍 Auckland Council Parks &amp; Rec</div>
+          <div class="partner-item">🏔️ Gurkha Memorial Trust</div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="crest-row">
+          <img src="assets/khukuri.svg" alt="FCK Crest">
+          <div>
+            <h3 style="font-size:1.15rem; font-weight:900; color:#FFF;">FOOTBALL CLUB KHUKURI</h3>
+            <span style="font-size:0.75rem; color:var(--accent-blue); font-weight:700;">AUCKLAND • NEW ZEALAND</span>
+          </div>
+        </div>
+        <p>
+          Founded in 2018, FC Khukuri Auckland is the premier Nepalese football club in New Zealand, dedicated to football excellence, youth empowerment, and cultural brotherhood.
+        </p>
+        <div class="footer-motto">वीरता र एकता • Courage, Unity &amp; Passion</div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Squads &amp; Teams</h4>
+        <ul class="footer-links">
+          <li><a href="training.html">NRF Senior Men</a></li>
+          <li><a href="training.html">NRF Senior Women</a></li>
+          <li><a href="training.html">Men's &amp; Women's Reserves</a></li>
+          <li><a href="training.html">Youth U13–U19 Academy</a></li>
+          <li><a href="trials.html">2026 Open Trials</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Club Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="matches.html">Matches &amp; Tournaments</a></li>
+          <li><a href="events.html">Events &amp; Community Galas</a></li>
+          <li><a href="contact.html">Keith Hay Park Ground Info</a></li>
+          <li><a href="signin.html">Member Portal &amp; Sign-in</a></li>
+          <li><a href="contact.html">Executive Committee</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Grounds &amp; Headquarters</h4>
+        <p style="color:var(--text-secondary); font-size:0.86rem; margin-bottom:12px;">
+          📍 <strong>Home Ground:</strong> Keith Hay Park Turf, 660 Richardson Rd, Mt Roskill, Auckland 1041<br>
+          📍 <strong>Training Complex:</strong> Ngahue Reserve, St Johns, Auckland<br>
+          📧 <strong>Email:</strong> admin@fckhukuri.co.nz
+        </p>
+        <a href="contact.html" class="btn btn-primary btn-sm">Get in Touch with FCK</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 Football Club Khukuri Auckland Incorporated. All Rights Reserved.</div>
+      <div>Affiliated with Northern Region Football (NRF) New Zealand.</div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

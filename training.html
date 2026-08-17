@@ -1,0 +1,278 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training Sessions | FC Khukuri Auckland</title>
+  <meta name="description" content="Weekly football training schedules for Youth Academy (U13-U19), Reserve squads, and Senior Men's and Women's teams of FC Khukuri Auckland.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/training.css">
+</head>
+<body>
+
+  <!-- Desktop Titlebar -->
+  <div class="desktop-titlebar">
+    <div class="titlebar-brand">
+      <img src="assets/khukuri.svg" alt="FCK Crest">
+      <span>FC Khukuri Auckland — Official Desktop App (v2.4)</span>
+    </div>
+    <div class="titlebar-status">
+      <span class="status-pill"><span class="status-dot"></span> Training Portal Sync Active</span>
+      <span id="liveAucklandClock">--:--:-- NZST (Auckland)</span>
+    </div>
+    <div class="titlebar-controls">
+      <button class="titlebar-btn" id="winMinimizeBtn">─</button>
+      <button class="titlebar-btn" id="winMaximizeBtn">▢</button>
+      <button class="titlebar-btn close-btn" id="winCloseBtn">✕</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <a href="index.html" class="club-brand">
+        <img src="assets/khukuri.svg" alt="FC Khukuri Logo" class="club-crest">
+        <div class="brand-text">
+          <h1>FC <span>KHUKURI</span></h1>
+          <p>Auckland • New Zealand</p>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="matches.html" class="nav-link badge-link">Matches & Tournaments</a></li>
+        <li><a href="trials.html" class="nav-link">Trials 2026</a></li>
+        <li><a href="events.html" class="nav-link">Events</a></li>
+        <li><a href="training.html" class="nav-link active">Training</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="signin.html" class="nav-link">Portal</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <div id="navAuthContainer">
+          <a href="signin.html" class="btn btn-primary btn-sm">Member Portal</a>
+        </div>
+        <button class="mobile-toggle" id="mobileNavToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- NRF Ticker -->
+  <div class="nrf-live-ticker">
+    <div class="ticker-left">
+      <span class="ticker-tag">PITCH SCHEDULE</span>
+      <div class="ticker-content">
+        <span>Training complex status: Keith Hay Park Turf 1 &amp; Ngahue Reserve <strong>OPEN</strong></span>
+      </div>
+    </div>
+    <div class="ticker-right">
+      <div id="nrfLiveWeather">Loading Auckland Pitch Weather...</div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="page-wrapper">
+
+      <!-- Hero Header -->
+      <section class="page-hero">
+        <div class="page-hero-badge">⚽ High Performance &amp; Grassroots</div>
+        <h1>Weekly Training Sessions &amp; Tactical Labs</h1>
+        <p>
+          Structured training regimens for all competitive tiers: Senior Men (NRF Conference), Senior Women (NRF Alliance), Reserve squads, and Youth Academy age groups (U13, U15, U17, U19).
+        </p>
+      </section>
+
+      <!-- Tactical Drill of the Week Card -->
+      <div class="drill-showcase-box">
+        <div class="section-header" style="margin-bottom: 12px;">
+          <div class="section-title">
+            <h2>🧠 Tactical Drill of the Week: 4v4+3 Positional Rondo</h2>
+            <p>Focus: Breaking through opponent mid-block with third-man runs</p>
+          </div>
+          <span style="font-size:0.75rem; color:var(--accent-blue); font-weight:800; border:1px solid var(--accent-blue); padding:2px 8px; border-radius:4px;">NRF SENIOR DRILL</span>
+        </div>
+
+        <div class="pitch-diagram">
+          <!-- Animated / styled markers representing players & ball -->
+          <div class="drill-marker red" style="top:25%; left:25%;">9</div>
+          <div class="drill-marker red" style="top:70%; left:25%;">10</div>
+          <div class="drill-marker red" style="top:25%; left:75%;">7</div>
+          <div class="drill-marker red" style="top:70%; left:75%;">11</div>
+
+          <div class="drill-marker yellow" style="top:40%; left:45%;">6</div>
+          <div class="drill-marker yellow" style="top:55%; left:52%;">8</div>
+
+          <div class="drill-marker ball" style="top:48%; left:35%;"></div>
+        </div>
+
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:16px; font-size:0.86rem; color:var(--text-secondary);">
+          <div>⚡ <strong>Rule:</strong> 3-touch maximum for reds; 1-touch for central yellow pivot players.</div>
+          <div>🎯 <strong>Coaching Objective:</strong> Quick diagonal body shape and immediate forward vision.</div>
+          <div>⏱️ <strong>Interval:</strong> 4 sets x 4 minutes with 90 seconds active recovery.</div>
+        </div>
+      </div>
+
+      <!-- Training Filter Bar (Squad Grade + Day) -->
+      <div class="training-filter-bar">
+        <div class="filter-row">
+          <span class="filter-row-label">Squad Grade:</span>
+          <button class="squad-pill-btn squad-filter-pill active" data-category="all">All Squads</button>
+          <button class="squad-pill-btn squad-filter-pill" data-category="senior_men">Senior Men (NRF)</button>
+          <button class="squad-pill-btn squad-filter-pill" data-category="senior_women">Senior Women (NRF)</button>
+          <button class="squad-pill-btn squad-filter-pill" data-category="reserves">Reserves (Men &amp; Women)</button>
+          <button class="squad-pill-btn squad-filter-pill" data-category="youth">Youth Academy (U13–U19)</button>
+        </div>
+      </div>
+
+      <!-- Day of the Week Selector -->
+      <div class="day-selector-grid">
+        <div class="day-btn active" data-day="all">
+          <span class="day-name">ALL</span>
+          <span class="day-title">Full Week</span>
+        </div>
+        <div class="day-btn" data-day="Monday">
+          <span class="day-name">MON</span>
+          <span class="day-title">Monday</span>
+        </div>
+        <div class="day-btn" data-day="Tuesday">
+          <span class="day-name">TUE</span>
+          <span class="day-title">Tuesday</span>
+        </div>
+        <div class="day-btn" data-day="Wednesday">
+          <span class="day-name">WED</span>
+          <span class="day-title">Wednesday</span>
+        </div>
+        <div class="day-btn" data-day="Thursday">
+          <span class="day-name">THU</span>
+          <span class="day-title">Thursday</span>
+        </div>
+        <div class="day-btn" data-day="Friday">
+          <span class="day-name">FRI</span>
+          <span class="day-title">Friday</span>
+        </div>
+        <div class="day-btn" data-day="Saturday">
+          <span class="day-name">SAT</span>
+          <span class="day-title">Saturday</span>
+        </div>
+      </div>
+
+      <!-- Training Sessions Grid -->
+      <div class="sessions-grid" id="sessionsGridContainer">
+        <!-- Injected via js/training.js -->
+      </div>
+
+      <!-- Player Attendance Check-in Portal Section -->
+      <section class="attendance-box" id="attendanceSection">
+        <div class="section-header" style="margin-bottom: 20px;">
+          <div class="section-title">
+            <h2>📋 Player Training Attendance Check-In</h2>
+            <p>Registered club players: Log your presence for today's session</p>
+          </div>
+        </div>
+
+        <form id="attendanceCheckInForm">
+          <div class="form-grid-3col">
+            <div class="form-group">
+              <label class="form-label">Player Full Name <span class="req">*</span></label>
+              <input type="text" id="attPlayerName" class="form-control" placeholder="e.g. Sujan Magar" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Squad Team <span class="req">*</span></label>
+              <select id="attSquadSelect" class="form-control" required>
+                <option value="" disabled selected>Select Your Squad...</option>
+                <option value="Senior Men First Team">Senior Men's First Team (NRF Conf)</option>
+                <option value="Senior Men Reserves">Senior Men's Reserves</option>
+                <option value="Senior Women First Team">Senior Women's First Team (NRF Alliance)</option>
+                <option value="Senior Women Reserves">Senior Women's Reserves</option>
+                <option value="Youth U19 Development">Youth Academy U19</option>
+                <option value="Youth U17 Academy">Youth Academy U17</option>
+                <option value="Junior U13-U15">Junior Academy U13 / U15</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Session Location / Day <span class="req">*</span></label>
+              <select id="attSessionSelect" class="form-control" required>
+                <option value="" disabled selected>Select Session Location...</option>
+                <option value="Keith Hay Park Turf 1 (Evening)">Keith Hay Park Turf 1 (Evening Session)</option>
+                <option value="Ngahue Reserve Turf 1 (Evening)">Ngahue Reserve Turf 1 (Evening Session)</option>
+                <option value="Keith Hay Park Field 2 (Junior Morning)">Keith Hay Park Field 2 (Morning)</option>
+                <option value="Mt Roskill Indoor Sports Hub">Mt Roskill Indoor Sports Hub</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-top:12px;">
+            <div style="font-size:0.8rem; color:var(--text-secondary);">
+              🔒 Real-time attendance is securely logged for coaching staff and NRF records.
+            </div>
+            <button type="submit" class="btn btn-primary btn-md">✓ Confirm Training Presence</button>
+          </div>
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="crest-row">
+          <img src="assets/khukuri.svg" alt="FCK Crest">
+          <div>
+            <h3 style="font-size:1.15rem; font-weight:900; color:#FFF;">FOOTBALL CLUB KHUKURI</h3>
+            <span style="font-size:0.75rem; color:var(--accent-blue); font-weight:700;">AUCKLAND • NEW ZEALAND</span>
+          </div>
+        </div>
+        <p>
+          Developing players with discipline, teamwork, and passion across all grades in Auckland.
+        </p>
+        <div class="footer-motto">वीरता र एकता • Courage, Unity &amp; Passion</div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Squads</h4>
+        <ul class="footer-links">
+          <li><a href="training.html">Senior Men</a></li>
+          <li><a href="training.html">Senior Women</a></li>
+          <li><a href="training.html">Reserves Squad</a></li>
+          <li><a href="training.html">Youth U13–U19</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="matches.html">Matches &amp; Tournaments</a></li>
+          <li><a href="trials.html">Trials 2026</a></li>
+          <li><a href="events.html">Upcoming Events</a></li>
+          <li><a href="signin.html">Member Portal</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Weather &amp; Ground Hotline</h4>
+        <p style="color:var(--text-secondary); font-size:0.86rem;">
+          In case of extreme weather, training pitch relocations are posted on the app ticker by 15:30 NZST.
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Football Club Khukuri Auckland. All Rights Reserved.</div>
+      <div>Affiliated with Northern Region Football (NRF).</div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/training.js"></script>
+</body>
+</html>

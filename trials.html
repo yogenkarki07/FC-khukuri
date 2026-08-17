@@ -1,0 +1,368 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 Player Trials | FC Khukuri Auckland</title>
+  <meta name="description" content="Register for FC Khukuri Auckland football trials for Senior Men, Senior Women, Reserves, and Youth Academy teams (U13-U19).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/trials.css">
+</head>
+<body>
+
+  <!-- Desktop Titlebar -->
+  <div class="desktop-titlebar">
+    <div class="titlebar-brand">
+      <img src="assets/khukuri.svg" alt="FCK Crest">
+      <span>FC Khukuri Auckland — Official Desktop App (v2.4)</span>
+    </div>
+    <div class="titlebar-status">
+      <span class="status-pill"><span class="status-dot"></span> Trials Registration Open</span>
+      <span id="liveAucklandClock">--:--:-- NZST (Auckland)</span>
+    </div>
+    <div class="titlebar-controls">
+      <button class="titlebar-btn" id="winMinimizeBtn">─</button>
+      <button class="titlebar-btn" id="winMaximizeBtn">▢</button>
+      <button class="titlebar-btn close-btn" id="winCloseBtn">✕</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <a href="index.html" class="club-brand">
+        <img src="assets/khukuri.svg" alt="FC Khukuri Logo" class="club-crest">
+        <div class="brand-text">
+          <h1>FC <span>KHUKURI</span></h1>
+          <p>Auckland • New Zealand</p>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="matches.html" class="nav-link badge-link">Matches & Tournaments</a></li>
+        <li><a href="trials.html" class="nav-link active">Trials 2026</a></li>
+        <li><a href="events.html" class="nav-link">Events</a></li>
+        <li><a href="training.html" class="nav-link">Training</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="signin.html" class="nav-link">Portal</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <div id="navAuthContainer">
+          <a href="signin.html" class="btn btn-primary btn-sm">Member Portal</a>
+        </div>
+        <button class="mobile-toggle" id="mobileNavToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- NRF Ticker -->
+  <div class="nrf-live-ticker">
+    <div class="ticker-left">
+      <span class="ticker-tag">TRIALS DESK</span>
+      <div class="ticker-content">
+        <span>Trial registrations open across all grades • Free registration for community players</span>
+      </div>
+    </div>
+    <div class="ticker-right">
+      <div id="nrfLiveWeather">Loading Auckland Pitch Weather...</div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="page-wrapper">
+
+      <!-- Page Hero -->
+      <section class="page-hero">
+        <div class="page-hero-badge">⚔️ 2026/2027 Season Intake</div>
+        <h1>FC Khukuri Player Trials &amp; Academy Scouting</h1>
+        <p>
+          Step onto the pitch with Auckland's premier Nepalese club. We are scouting dedicated footballers across Senior Men's &amp; Women's First Teams, Reserves, and Youth Academy age groups (U13, U15, U17, U19).
+        </p>
+      </section>
+
+      <!-- Trial Tiers Grid -->
+      <section style="margin-bottom: 40px;">
+        <div class="section-header">
+          <div class="section-title">
+            <h2>Trial Schedules by Squad Grade</h2>
+            <p>Assessment sessions held at Keith Hay Park Turf &amp; Ngahue Reserve</p>
+          </div>
+        </div>
+
+        <div class="trials-grid">
+          <!-- Senior Men -->
+          <div class="trial-tier-card featured">
+            <span class="tier-badge">NRF Men's Championship</span>
+            <h3>Senior Men's First &amp; Reserves</h3>
+            <p style="font-size:0.86rem; color:var(--text-secondary);">For competitive players aged 18+ looking to compete in Northern Region Football tier competitions and the Gurkha Cup.</p>
+            <ul class="trial-meta-list">
+              <li>📅 <strong>Dates:</strong> Tue 25 Aug &amp; Thu 27 Aug 2026</li>
+              <li>⏰ <strong>Time:</strong> 18:30 – 20:30 NZST</li>
+              <li>📍 <strong>Ground:</strong> Keith Hay Park Turf 1</li>
+              <li>👤 <strong>Head Coach:</strong> Coach Roshan Gurung (NRF Senior C)</li>
+            </ul>
+            <a href="#trialFormSection" class="btn btn-primary btn-sm" style="width:100%;">Register for Men's Trial</a>
+          </div>
+
+          <!-- Senior Women -->
+          <div class="trial-tier-card featured">
+            <span class="tier-badge">NRF Women's Conference</span>
+            <h3>Senior Women's First Team</h3>
+            <p style="font-size:0.86rem; color:var(--text-secondary);">Empowering female footballers in Auckland. Dedicated coaching, technical training, and league matches.</p>
+            <ul class="trial-meta-list">
+              <li>📅 <strong>Dates:</strong> Wed 26 Aug &amp; Fri 28 Aug 2026</li>
+              <li>⏰ <strong>Time:</strong> 18:00 – 19:45 NZST</li>
+              <li>📍 <strong>Ground:</strong> Ngahue Reserve Field 1</li>
+              <li>👤 <strong>Head Coach:</strong> Coach Sabina Thapa</li>
+            </ul>
+            <a href="#trialFormSection" class="btn btn-blue btn-sm" style="width:100%;">Register for Women's Trial</a>
+          </div>
+
+          <!-- Youth Academy -->
+          <div class="trial-tier-card">
+            <span class="tier-badge">Auckland Youth Pathway</span>
+            <h3>Youth Academy (U13–U19)</h3>
+            <p style="font-size:0.86rem; color:var(--text-secondary);">Age-group development grades: U13 (born 2013-14), U15 (2011-12), U17 (2009-10), U19 (2007-08).</p>
+            <ul class="trial-meta-list">
+              <li>📅 <strong>Dates:</strong> Saturday 29 Aug 2026</li>
+              <li>⏰ <strong>Time:</strong> 09:30 – 12:30 NZST (Staggered)</li>
+              <li>📍 <strong>Ground:</strong> Keith Hay Park Field 2</li>
+              <li>👤 <strong>Director:</strong> Academy Lead Bikash Shrestha</li>
+            </ul>
+            <a href="#trialFormSection" class="btn btn-secondary btn-sm" style="width:100%;">Register for Youth Trial</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 Assessment Pillars -->
+      <section style="margin-bottom: 40px;">
+        <div class="section-header">
+          <div class="section-title">
+            <h2>Scouting &amp; Selection Criteria</h2>
+            <p>What our coaching staff evaluates during the trial matches</p>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">🎯</div>
+            <h3>1. Technical Mastery</h3>
+            <p>First touch control in tight spaces, passing accuracy, 1v1 dribbling execution, body shape when receiving under pressure, and shooting technique.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">🧠</div>
+            <h3>2. Game Intelligence</h3>
+            <p>Spatial awareness, tactical discipline in offensive/defensive transitions, scanning frequency, decision-making speed, and defensive tracking.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">⚡</div>
+            <h3>3. Athletic Conditioning</h3>
+            <p>High-intensity sprint repeatability, change of direction agility, physical resilience, balance on artificial turf, and 90-minute stamina.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Registration Form Container -->
+      <section class="registration-container" id="trialFormSection">
+        <div class="section-header" style="margin-bottom: 24px;">
+          <div class="section-title">
+            <h2>📝 Official Trial Registration Form</h2>
+            <p>Please fill out your details to receive your instant Digital Trial Pass</p>
+          </div>
+        </div>
+
+        <form id="trialRegistrationForm">
+          <div class="form-grid-2col">
+            <div class="form-group">
+              <label class="form-label">Full Name <span class="req">*</span></label>
+              <input type="text" id="playerName" class="form-control" placeholder="e.g. Aarav Sharma" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Date of Birth <span class="req">*</span></label>
+              <input type="date" id="playerDob" class="form-control" required>
+            </div>
+          </div>
+
+          <div class="form-grid-3col">
+            <div class="form-group">
+              <label class="form-label">Target Squad Category <span class="req">*</span></label>
+              <select id="squadCategory" class="form-control" required>
+                <option value="" disabled selected>Select Squad Grade...</option>
+                <option value="Senior Men First Team">Senior Men's First Team (NRF Conf)</option>
+                <option value="Senior Men Reserves">Senior Men's Reserves</option>
+                <option value="Senior Women First Team">Senior Women's First Team (NRF Alliance)</option>
+                <option value="Senior Women Reserves">Senior Women's Reserves</option>
+                <option value="Youth U19 Academy">Youth U19 Academy Grade</option>
+                <option value="Youth U17 Academy">Youth U17 Academy Grade</option>
+                <option value="Youth U15 Academy">Youth U15 Academy Grade</option>
+                <option value="Youth U13 Junior">Youth U13 Junior Grade</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Primary Playing Position <span class="req">*</span></label>
+              <select id="playerPosition" class="form-control" required>
+                <option value="" disabled selected>Select Position...</option>
+                <option value="Goalkeeper (GK)">Goalkeeper (GK)</option>
+                <option value="Center Back (CB)">Center Back (CB)</option>
+                <option value="Full Back / Wing Back (LB/RB)">Full Back / Wing Back (LB/RB)</option>
+                <option value="Defensive Midfield (CDM)">Defensive Midfielder (CDM)</option>
+                <option value="Central / Attacking Midfield (CM/CAM)">Central / Attacking Midfield (CM/CAM)</option>
+                <option value="Winger (LW/RW)">Winger (LW/RW)</option>
+                <option value="Striker / Center Forward (ST/CF)">Striker / Center Forward (ST/CF)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">NZ Football Comet ID (Optional)</label>
+              <input type="text" id="playerCometId" class="form-control" placeholder="e.g. NZF-982341">
+            </div>
+          </div>
+
+          <div class="form-grid-3col">
+            <div class="form-group">
+              <label class="form-label">Contact Phone <span class="req">*</span></label>
+              <input type="tel" id="playerPhone" class="form-control" placeholder="e.g. 021 123 4567" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address <span class="req">*</span></label>
+              <input type="email" id="playerEmail" class="form-control" placeholder="e.g. aarav@example.co.nz" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Emergency Contact Name &amp; Phone <span class="req">*</span></label>
+              <input type="text" id="emergencyContact" class="form-control" placeholder="e.g. Sunil Sharma (022 987 6543)" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Previous Clubs / Football Experience</label>
+            <textarea id="playerExp" class="form-control" placeholder="Mention any past clubs in NZ or Nepal, school premier league experience, or achievements..."></textarea>
+          </div>
+
+          <div style="text-align: right;">
+            <button type="submit" class="btn btn-primary btn-lg">Generate Official Trial Pass ➔</button>
+          </div>
+        </form>
+
+        <!-- Dynamic Trial Pass Container -->
+        <div id="trialPassResultContainer" style="display:none;"></div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section>
+        <div class="section-header">
+          <div class="section-title">
+            <h2>Frequently Asked Questions</h2>
+            <p>Everything you need to know before attending FC Khukuri trials</p>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Is there any registration fee to attend the trials?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              No. Trial attendance is 100% free of charge for all age groups and senior categories. We are committed to barrier-free grassroots scouting for the entire community.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>What gear do I need to bring on trial day?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              Please arrive with football boots (moulded studs or turf boots suited for Keith Hay Park artificial turf), shin guards (mandatory for safety), water bottle, and athletic attire.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Can international students or work visa holders trial for FC Khukuri?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              Yes! FC Khukuri welcomes all Nepalese community members, international students, permanent residents, and Kiwi footballers. We will assist with NZ Football Comet registration upon selection.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>When will trial results and squad announcements be released?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              Head coaches will contact trialing players via email and phone within 72 hours of the final session. Selected players will receive their official squad invitation and training schedule.
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="crest-row">
+          <img src="assets/khukuri.svg" alt="FCK Crest">
+          <div>
+            <h3 style="font-size:1.15rem; font-weight:900; color:#FFF;">FOOTBALL CLUB KHUKURI</h3>
+            <span style="font-size:0.75rem; color:var(--accent-blue); font-weight:700;">AUCKLAND • NEW ZEALAND</span>
+          </div>
+        </div>
+        <p>
+          Official player intake portal for Football Club Khukuri Auckland. Building champions on and off the football pitch.
+        </p>
+        <div class="footer-motto">वीरता र एकता • Courage, Unity &amp; Passion</div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Squads</h4>
+        <ul class="footer-links">
+          <li><a href="training.html">Senior Men</a></li>
+          <li><a href="training.html">Senior Women</a></li>
+          <li><a href="training.html">Reserves Squad</a></li>
+          <li><a href="training.html">Youth U13–U19</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="matches.html">Fixtures &amp; Standings</a></li>
+          <li><a href="events.html">Events &amp; Tournaments</a></li>
+          <li><a href="training.html">Training Times</a></li>
+          <li><a href="signin.html">Member Portal</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Trial Support Hotline</h4>
+        <p style="color:var(--text-secondary); font-size:0.86rem;">
+          Have questions about your age group or eligibility? Contact our Coaching Coordinator at <strong>trials@fckhukuri.co.nz</strong>.
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Football Club Khukuri Auckland. All Rights Reserved.</div>
+      <div>Affiliated with Northern Region Football (NRF).</div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/trials.js"></script>
+</body>
+</html>

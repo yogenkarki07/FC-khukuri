@@ -1,0 +1,54 @@
+{
+  "application": "FC Khukuri Auckland Desktop App",
+  "version": "2.4.0",
+  "updatedAt": "2026-08-17T11:37:00+12:00",
+  "pages": [
+    {
+      "name": "Home",
+      "html": "index.html",
+      "css": "css/home.css",
+      "js": "js/home.js"
+    },
+    {
+      "name": "Matches and Tournaments",
+      "html": "matches.html",
+      "css": "css/matches.css",
+      "js": "js/matches.js"
+    },
+    {
+      "name": "Trials",
+      "html": "trials.html",
+      "css": "css/trials.css",
+      "js": "js/trials.js"
+    },
+    {
+      "name": "Events",
+      "html": "events.html",
+      "css": "css/events.css",
+      "js": "js/events.js"
+    },
+    {
+      "name": "Training",
+      "html": "training.html",
+      "css": "css/training.css",
+      "js": "js/training.js"
+    },
+    {
+      "name": "Contact",
+      "html": "contact.html",
+      "css": "css/contact.css",
+      "js": "js/contact.js"
+    },
+    {
+      "name": "Sign-in",
+      "html": "signin.html",
+      "css": "css/signin.css",
+      "js": "js/signin.js"
+    }
+  ],
+  "apiIntegrations": [
+    "Northern Region Football (NRF) New Zealand League Service",
+    "Open-Meteo Auckland Real-time Weather API",
+    "Auckland Council Grounds Inspection Feed"
+  ]
+}

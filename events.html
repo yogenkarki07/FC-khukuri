@@ -1,0 +1,244 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Club Events &amp; Community Festivals | FC Khukuri Auckland</title>
+  <meta name="description" content="Explore tournaments, Nepalese cultural football galas, youth coaching masterclasses, and annual awards nights organized by FC Khukuri Auckland.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/events.css">
+</head>
+<body>
+
+  <!-- Desktop App System Bar -->
+  <div class="desktop-titlebar">
+    <div class="titlebar-brand">
+      <img src="assets/khukuri.svg" alt="FCK Crest">
+      <span>FC Khukuri Auckland — Official Desktop App (v2.4)</span>
+    </div>
+    <div class="titlebar-status">
+      <span class="status-pill"><span class="status-dot"></span> Community Events Active</span>
+      <span id="liveAucklandClock">--:--:-- NZST (Auckland)</span>
+    </div>
+    <div class="titlebar-controls">
+      <button class="titlebar-btn" id="winMinimizeBtn">─</button>
+      <button class="titlebar-btn" id="winMaximizeBtn">▢</button>
+      <button class="titlebar-btn close-btn" id="winCloseBtn">✕</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <a href="index.html" class="club-brand">
+        <img src="assets/khukuri.svg" alt="FC Khukuri Logo" class="club-crest">
+        <div class="brand-text">
+          <h1>FC <span>KHUKURI</span></h1>
+          <p>Auckland • New Zealand</p>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="matches.html" class="nav-link badge-link">Matches & Tournaments</a></li>
+        <li><a href="trials.html" class="nav-link">Trials 2026</a></li>
+        <li><a href="events.html" class="nav-link active">Events</a></li>
+        <li><a href="training.html" class="nav-link">Training</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="signin.html" class="nav-link">Portal</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <div id="navAuthContainer">
+          <a href="signin.html" class="btn btn-primary btn-sm">Member Portal</a>
+        </div>
+        <button class="mobile-toggle" id="mobileNavToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- NRF Ticker -->
+  <div class="nrf-live-ticker">
+    <div class="ticker-left">
+      <span class="ticker-tag">COMMUNITY CALENDAR</span>
+      <div class="ticker-content">
+        <span>Auckland Nepalese Football Galas &amp; Tournaments 2026</span>
+      </div>
+    </div>
+    <div class="ticker-right">
+      <div id="nrfLiveWeather">Loading Auckland Pitch Weather...</div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="page-wrapper">
+
+      <!-- Hero Header -->
+      <section class="page-hero">
+        <div class="page-hero-badge">🎉 Cultural &amp; Sporting Gatherings</div>
+        <h1>Club Events, Galas &amp; Tournaments</h1>
+        <p>
+          Football Club Khukuri is more than just a sports team — we are the vibrant heartbeat of the Nepalese community in Auckland. Join our competitive tournaments, festive galas, and youth development clinics.
+        </p>
+      </section>
+
+      <!-- Featured Big Event Card -->
+      <div class="featured-event-card">
+        <div>
+          <span class="featured-tag">🔥 HIGHLIGHT OF THE YEAR</span>
+          <h2>Dashain &amp; Tihar Nepalese Football Cup 2026</h2>
+          <p>
+            The pinnacle sporting celebration for the Nepalese diaspora in New Zealand. 16 competitive squads from Auckland, Hamilton, Wellington, Christchurch, and Palmerston North battle for the coveted Golden Khukuri Shield, accompanied by Nepalese food stalls, live folk music, and children's activities.
+          </p>
+
+          <div class="event-key-details">
+            <div>📅 <strong>Dates:</strong> 10 – 12 October 2026 (Labor Weekend Festival)</div>
+            <div>📍 <strong>Location:</strong> Keith Hay Park Turf &amp; Fields 1-4, Mt Roskill, Auckland</div>
+            <div>🏆 <strong>Tournament Prize Pool:</strong> $10,000 NZD + Trophies &amp; Medals</div>
+          </div>
+
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <button class="btn btn-primary btn-lg" onclick="openRsvpModal('EVT-2026-01')">Reserve Free Spectator Pass</button>
+            <button class="btn btn-secondary btn-lg" onclick="exportToCalendar('EVT-2026-01')">📅 Export to Calendar</button>
+          </div>
+        </div>
+
+        <div class="event-visual-box">
+          <span class="festival-icon">🏮🇳🇵⚽</span>
+          <h4>Festival Highlights</h4>
+          <ul style="list-style:none; font-size:0.84rem; color:var(--text-secondary); line-height:1.8; text-align:left;">
+            <li>✓ 16 National Teams Competing</li>
+            <li>✓ Live Momo &amp; Sel Roti Food Trucks</li>
+            <li>✓ Traditional Panche Baaja &amp; Folk Dance</li>
+            <li>✓ Youth Under-14 Skills Challenge</li>
+            <li>✓ Free On-site Parking &amp; Family Hub</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Events Filter Toolbar -->
+      <div class="events-toolbar">
+        <div class="filter-group">
+          <button class="filter-btn event-filter-btn active" data-category="all">All Events</button>
+          <button class="filter-btn event-filter-btn" data-category="cultural">Cultural Festivals</button>
+          <button class="filter-btn event-filter-btn" data-category="competitive">Tournaments</button>
+          <button class="filter-btn event-filter-btn" data-category="youth">Youth Clinics</button>
+          <button class="filter-btn event-filter-btn" data-category="social">Awards &amp; Social</button>
+        </div>
+      </div>
+
+      <!-- Events Grid -->
+      <div class="events-grid" id="eventsGridContainer">
+        <!-- Injected via js/events.js -->
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Event RSVP Modal -->
+  <div class="modal-overlay" id="eventRsvpModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Reserve Event Pass / RSVP</h3>
+        <button class="modal-close" data-close-modal>✕</button>
+      </div>
+      <div class="modal-body">
+        <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:16px;">
+          Event: <strong id="rsvpEventTitle" style="color:var(--accent-blue);">Dashain &amp; Tihar Cup 2026</strong>
+        </p>
+
+        <form id="eventRsvpForm">
+          <input type="hidden" id="rsvpEventIdInput">
+
+          <div class="form-group">
+            <label class="form-label">Your Name <span class="req">*</span></label>
+            <input type="text" id="rsvpName" class="form-control" placeholder="e.g. Binod Karki" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Email Address <span class="req">*</span></label>
+            <input type="email" id="rsvpEmail" class="form-control" placeholder="e.g. binod@gmail.com" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Number of Attendees / Passes <span class="req">*</span></label>
+            <select id="rsvpCount" class="form-control" required>
+              <option value="1">1 Person</option>
+              <option value="2">2 Persons</option>
+              <option value="3">3 Persons</option>
+              <option value="4">4 Persons (Family Pass)</option>
+              <option value="5+">5+ Group Pass</option>
+            </select>
+          </div>
+
+          <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:24px;">
+            <button type="button" class="btn btn-secondary btn-sm" onclick="closeModal('eventRsvpModal')">Cancel</button>
+            <button type="submit" class="btn btn-primary btn-sm">Confirm Free RSVP Pass</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="crest-row">
+          <img src="assets/khukuri.svg" alt="FCK Crest">
+          <div>
+            <h3 style="font-size:1.15rem; font-weight:900; color:#FFF;">FOOTBALL CLUB KHUKURI</h3>
+            <span style="font-size:0.75rem; color:var(--accent-blue); font-weight:700;">AUCKLAND • NEW ZEALAND</span>
+          </div>
+        </div>
+        <p>
+          Celebrating community, culture, and football brotherhood across Auckland and New Zealand.
+        </p>
+        <div class="footer-motto">वीरता र एकता • Courage, Unity &amp; Passion</div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Squads</h4>
+        <ul class="footer-links">
+          <li><a href="training.html">Senior Men</a></li>
+          <li><a href="training.html">Senior Women</a></li>
+          <li><a href="training.html">Reserves Squad</a></li>
+          <li><a href="training.html">Youth U13–U19</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="matches.html">Matches &amp; Tournaments</a></li>
+          <li><a href="trials.html">Trials 2026</a></li>
+          <li><a href="training.html">Training Schedules</a></li>
+          <li><a href="signin.html">Member Portal</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Host an Event with Us</h4>
+        <p style="color:var(--text-secondary); font-size:0.86rem; margin-bottom:12px;">
+          Interested in partnering or sponsoring a community tournament?
+        </p>
+        <a href="contact.html" class="btn btn-secondary btn-sm">Contact Event Committee</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Football Club Khukuri Auckland. All Rights Reserved.</div>
+      <div>Affiliated with Northern Region Football (NRF).</div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/events.js"></script>
+</body>
+</html>
